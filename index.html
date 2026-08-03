@@ -1,35 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sadika Jahin - Aspiring Software Engineer Portfolio">
+    <title>Sadika Jahin | Aspiring Software Engineer</title>
 
-    <title>Sadika Jahin | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <!-- Background Effects -->
-    <div class="background-circle circle-one"></div>
-    <div class="background-circle circle-two"></div>
-
-
-    <!-- ================= NAVBAR ================= -->
+    <div class="cursor-glow"></div>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+    <div class="noise"></div>
 
     <header class="navbar">
-
-        <div class="logo">
-            S<span>.</span>J
-        </div>
+        <a href="#home" class="logo" aria-label="Sadika Jahin home">S<span>.</span>J</a>
 
         <nav>
             <a href="#home" class="active">HOME</a>
@@ -37,557 +27,337 @@
             <a href="#skills">SKILLS</a>
             <a href="#projects">PROJECTS</a>
             <a href="#education">EDUCATION</a>
+            <a href="#activities">LIFE</a>
             <a href="#contact">CONTACT</a>
         </nav>
 
-        <div class="nav-buttons">
-
-            <button id="themeButton" title="Change Theme">
-                ☾
-            </button>
-
-            <a href="#contact" class="resume-button">
-                RESUME
-            </a>
-
+        <div class="nav-actions">
+            <button id="themeButton" class="icon-button" title="Toggle theme" aria-label="Toggle theme">☾</button>
+            <a href="#contact" class="nav-cta">LET'S TALK <span>↗</span></a>
         </div>
-
     </header>
 
-
-    <!-- ================= HOME ================= -->
-
     <main>
-
+        <!-- HERO -->
         <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <div class="eyebrow"><span></span> SOFTWARE ENGINEERING STUDENT</div>
 
-            <div class="hero-content">
+                <h1>Sadika <em>Jahin</em></h1>
 
-                <p class="small-title">
-                    SOFTWARE ENGINEERING STUDENT
-                </p>
-
-                <h1>
-                    Sadika <span>Jahin</span>
-                </h1>
+                <div class="hero-role">
+                    <span class="role-line"></span>
+                    <span>Aspiring Software Engineer</span>
+                    <span class="role-line"></span>
+                </div>
 
                 <p class="hero-description">
-                    Passionate about software development, web technologies,
-                    and creating meaningful digital solutions through code.
+                    I am a Software Engineering student who enjoys learning, building practical projects,
+                    and turning ideas into useful digital experiences.
                 </p>
 
-                <div class="availability">
-                    <span></span>
-                    Open to learning, collaboration and new opportunities.
+                <div class="hero-actions">
+                    <a href="#projects" class="primary-button">EXPLORE MY WORK <span>↗</span></a>
+                    <a href="#contact" class="secondary-button">GET IN TOUCH</a>
                 </div>
 
-                <div class="hero-buttons">
-
-                    <a href="#projects" class="primary-button">
-                        VIEW PROJECTS
-                    </a>
-
-                    <a href="#contact" class="secondary-button">
-                        GET IN TOUCH
-                    </a>
-
+                <div class="hero-socials">
+                    <a href="https://github.com/jahinsadika369-cloud" target="_blank" rel="noopener">GitHub</a>
+                    <i></i>
+                    <a href="https://www.linkedin.com/in/sadika-jahin-58b9622b3" target="_blank" rel="noopener">LinkedIn</a>
+                    <i></i>
+                    <a href="mailto:sadikajahin988@gmail.com">Email</a>
                 </div>
-
             </div>
 
+            <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
         </section>
 
-
-        <!-- ================= STATS ================= -->
-
-        <section class="stats">
-
-            <div class="stat-card">
-                <h2>3+</h2>
-                <p>Projects</p>
+        <!-- STATS -->
+        <section class="stats section-width">
+            <div class="stat-card reveal">
+                <strong>3<span>+</span></strong>
+                <small>PROJECTS</small>
             </div>
-
-            <div class="stat-card">
-                <h2>6+</h2>
-                <p>Technical Skills</p>
+            <div class="stat-card reveal">
+                <strong>6<span>th</span></strong>
+                <small>SEMESTER</small>
             </div>
-
-            <div class="stat-card">
-                <h2>2026</h2>
-                <p>Current Journey</p>
+            <div class="stat-card reveal">
+                <strong>3</strong>
+                <small>LANGUAGES</small>
             </div>
-
-            <div class="stat-card">
-                <h2>∞</h2>
-                <p>Learning Mindset</p>
+            <div class="stat-card reveal">
+                <strong>∞</strong>
+                <small>WILL TO LEARN</small>
             </div>
-
         </section>
 
-
-        <!-- ================= ABOUT ================= -->
-
-        <section id="about" class="section">
-
-            <div class="section-heading">
-
-                <p>GET TO KNOW ME</p>
-
-                <h2>
-                    About <span>Me</span>
-                </h2>
-
+        <!-- ABOUT -->
+        <section id="about" class="section section-width">
+            <div class="section-heading reveal">
+                <p>01 / INTRODUCTION</p>
+                <h2>A little <em>about me.</em></h2>
             </div>
 
-
-            <div class="about-content">
-
-                <div class="about-text">
-
-                    <h3>
-                        Hello! I'm Sadika Jahin.
-                    </h3>
-
-                    <p>
-                        I am a Software Engineering student at
-                        Daffodil International University with a strong
-                        interest in programming, web development and
-                        software engineering.
-                    </p>
-
-                    <p>
-                        I enjoy learning new technologies and turning
-                        ideas into practical projects. I am continuously
-                        improving my technical and problem-solving skills
-                        through academic and personal projects.
-                    </p>
-
-                </div>
-
-
-                <div class="about-box">
-
-                    <div>
-                        <span>NAME</span>
-                        <strong>Sadika Jahin</strong>
+            <div class="about-layout">
+                <div class="profile-frame reveal">
+                    <div class="profile-image-wrap">
+                        <!-- Put your photo at: images/profile.jpg -->
+                        <img src="images/profile.jpg" alt="Sadika Jahin profile photo"
+                             onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');">
+                        <div class="placeholder-content">
+                            <span>SJ</span>
+                            <small>PROFILE PHOTO</small>
+                        </div>
                     </div>
-
-                    <div>
-                        <span>FIELD</span>
-                        <strong>Software Engineering</strong>
-                    </div>
-
-                    <div>
-                        <span>UNIVERSITY</span>
-                        <strong>Daffodil International University</strong>
-                    </div>
-
-                    <div>
-                        <span>LOCATION</span>
+                    <div class="profile-caption">
+                        <span>BASED IN</span>
                         <strong>Bangladesh</strong>
                     </div>
-
                 </div>
 
+                <div class="about-copy reveal">
+                    <span class="mini-label">HELLO, I'M SADIKA</span>
+                    <h3>Learning. Building. <em>Growing.</em></h3>
+
+                    <p>
+                        I am Sadika Jahin, a Software Engineering student at Daffodil International University.
+                        I am interested in software development, web technologies, and learning how technology
+                        can be used to create practical solutions.
+                    </p>
+                    <p>
+                        I enjoy working on academic and personal projects, exploring new tools, and improving
+                        my programming and problem-solving skills. I am still growing as a developer, but I am
+                        curious, consistent, and willing to learn from every project I take on.
+                    </p>
+
+                    <div class="goal-box">
+                        <span>CAREER GOAL</span>
+                        <p>To build a strong career as a software engineer in a leading engineering or technology company.</p>
+                    </div>
+                </div>
             </div>
 
+            <div class="info-grid">
+                <div class="info-card reveal"><span>FULL NAME</span><strong>Sadika Jahin</strong></div>
+                <div class="info-card reveal"><span>DEGREE</span><strong>B.Sc. in Software Engineering</strong></div>
+                <div class="info-card reveal"><span>UNIVERSITY</span><strong>Daffodil International University</strong></div>
+                <div class="info-card reveal"><span>CURRENT LEVEL</span><strong>6th Semester</strong></div>
+            </div>
         </section>
 
-
-        <!-- ================= SKILLS ================= -->
-
-        <section id="skills" class="section">
-
-            <div class="section-heading">
-
-                <p>WHAT I WORK WITH</p>
-
-                <h2>
-                    My <span>Skills</span>
-                </h2>
-
+        <!-- SKILLS -->
+        <section id="skills" class="section section-width">
+            <div class="section-heading reveal">
+                <p>02 / TOOLKIT</p>
+                <h2>Things I <em>work with.</em></h2>
             </div>
-
 
             <div class="skills-grid">
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        HTML
-                    </div>
-
+                <article class="skill-card reveal">
+                    <div class="skill-top"><span class="skill-number">01</span><span class="skill-icon">HTML</span></div>
                     <h3>HTML</h3>
+                    <p>Building structured and semantic web pages.</p>
+                </article>
 
-                    <p>
-                        Building structured and semantic web pages.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        CSS
-                    </div>
-
+                <article class="skill-card reveal">
+                    <div class="skill-top"><span class="skill-number">02</span><span class="skill-icon">CSS</span></div>
                     <h3>CSS</h3>
+                    <p>Creating responsive and attractive interfaces.</p>
+                </article>
 
-                    <p>
-                        Creating responsive and attractive interfaces.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        JS
-                    </div>
-
+                <article class="skill-card reveal">
+                    <div class="skill-top"><span class="skill-number">03</span><span class="skill-icon">JS</span></div>
                     <h3>JavaScript</h3>
+                    <p>Adding interaction and functionality to websites.</p>
+                </article>
 
-                    <p>
-                        Adding interaction and functionality to websites.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        C
-                    </div>
-
+                <article class="skill-card reveal">
+                    <div class="skill-top"><span class="skill-number">04</span><span class="skill-icon">C/C++</span></div>
                     <h3>C / C++</h3>
+                    <p>Problem solving and programming fundamentals.</p>
+                </article>
 
-                    <p>
-                        Problem solving and programming fundamentals.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        PY
-                    </div>
-
+                <article class="skill-card reveal">
+                    <div class="skill-top"><span class="skill-number">05</span><span class="skill-icon">PY</span></div>
                     <h3>Python</h3>
+                    <p>Learning programming and software development.</p>
+                </article>
 
-                    <p>
-                        Learning programming and software development.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        GIT
-                    </div>
-
+                <article class="skill-card reveal">
+                    <div class="skill-top"><span class="skill-number">06</span><span class="skill-icon">GIT</span></div>
                     <h3>Git & GitHub</h3>
-
-                    <p>
-                        Managing and collaborating on projects.
-                    </p>
-
-                </div>
-
+                    <p>Managing and collaborating on projects.</p>
+                </article>
             </div>
-
         </section>
 
-
-        <!-- ================= PROJECTS ================= -->
-
-        <section id="projects" class="section">
-
-            <div class="section-heading">
-
-                <p>MY RECENT WORK</p>
-
-                <h2>
-                    Featured <span>Projects</span>
-                </h2>
-
+        <!-- PROJECTS -->
+        <section id="projects" class="section section-width">
+            <div class="section-heading reveal">
+                <p>03 / SELECTED WORK</p>
+                <h2>Projects I've <em>built.</em></h2>
             </div>
-
 
             <div class="projects-grid">
-
-
-                <!-- PROJECT 01 -->
-
-                <article class="project-card">
-
-                    <div class="project-number">
-                        01
-                    </div>
-
+                <article class="project-card reveal">
+                    <div class="project-number">01</div>
                     <div class="project-content">
-
-                        <p class="project-type">
-                            WEB APPLICATION
-                        </p>
-
-                        <h3>
-                            MarketBridge
-                        </h3>
-
-                        <p>
-                            A digital marketplace designed to connect
-                            customers and sellers with useful features
-                            for product discovery, product management
-                            and smart recommendations.
-                        </p>
-
-                        <div class="project-tags">
-
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-
-                        </div>
-
+                        <p class="project-type">WEB APPLICATION</p>
+                        <h3>MarketBridge</h3>
+                        <p>A digital marketplace designed to connect customers and sellers with useful features for product discovery, product management and smart recommendations.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
                     </div>
-
                 </article>
 
-
-                <!-- PROJECT 02 -->
-
-                <article class="project-card">
-
-                    <div class="project-number">
-                        02
-                    </div>
-
+                <article class="project-card reveal">
+                    <div class="project-number">02</div>
                     <div class="project-content">
-
-                        <p class="project-type">
-                            ARDUINO PROJECT
-                        </p>
-
-                        <h3>
-                            Smart Blind Stick
-                        </h3>
-
-                        <p>
-                            An intelligent assistive device that detects
-                            obstacles and water using sensors and provides
-                            vibration-based alerts to help visually
-                            impaired people move more safely.
-                        </p>
-
-                        <div class="project-tags">
-
-                            <span>Arduino</span>
-                            <span>Sensors</span>
-                            <span>C++</span>
-
-                        </div>
-
+                        <p class="project-type">ARDUINO PROJECT</p>
+                        <h3>Smart Blind Stick</h3>
+                        <p>An intelligent assistive device that detects obstacles and water using sensors and provides vibration-based alerts to help visually impaired people move more safely.</p>
+                        <div class="project-tags"><span>Arduino</span><span>Sensors</span><span>C++</span></div>
                     </div>
-
                 </article>
 
-
-                <!-- PROJECT 03 -->
-
-                <article class="project-card">
-
-                    <div class="project-number">
-                        03
-                    </div>
-
+                <article class="project-card reveal">
+                    <div class="project-number">03</div>
                     <div class="project-content">
-
-                        <p class="project-type">
-                            SAFETY & IOT PROJECT
-                        </p>
-
-                        <h3>
-                            Safety Band
-                        </h3>
-
-                        <p>
-                            A smart wearable safety device designed for
-                            emergency situations. When the user faces
-                            danger, pressing the emergency button can
-                            trigger an emergency call and share the
-                            user's current location with a selected
-                            emergency contact.
-                        </p>
-
-                        <div class="project-tags">
-
-                            <span>IoT</span>
-                            <span>GPS</span>
-                            <span>GSM</span>
-                            <span>Emergency Alert</span>
-
-                        </div>
-
+                        <p class="project-type">SAFETY & IOT PROJECT</p>
+                        <h3>Safety Band</h3>
+                        <p>A smart wearable safety device designed for emergency situations. An emergency button can trigger an emergency call and share the user's current location with a selected emergency contact.</p>
+                        <div class="project-tags"><span>IoT</span><span>GPS</span><span>GSM</span><span>Emergency Alert</span></div>
                     </div>
-
                 </article>
-
-
             </div>
-
         </section>
 
-
-        <!-- ================= EDUCATION ================= -->
-
-        <section id="education" class="section">
-
-            <div class="section-heading">
-
-                <p>MY ACADEMIC JOURNEY</p>
-
-                <h2>
-                    My <span>Education</span>
-                </h2>
-
+        <!-- EDUCATION -->
+        <section id="education" class="section section-width">
+            <div class="section-heading reveal">
+                <p>04 / ACADEMIC JOURNEY</p>
+                <h2>Where I've <em>learned.</em></h2>
             </div>
 
+            <div class="timeline">
+                <article class="education-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="education-date">2023 — PRESENT</div>
+                    <div class="education-content">
+                        <span>BACHELOR'S DEGREE</span>
+                        <h3>B.Sc. in Software Engineering</h3>
+                        <h4>Daffodil International University</h4>
+                        <p>Currently studying Software Engineering and building practical knowledge through programming, web development, algorithms, projects, and software engineering coursework.</p>
+                        <b>6th Semester</b>
+                    </div>
+                </article>
 
-            <div class="education-card">
+                <article class="education-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="education-date">2021 — 2023</div>
+                    <div class="education-content">
+                        <span>HIGHER SECONDARY</span>
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <h4>Govt. Yasin College, Faridpur</h4>
+                        <p>Completed HSC in 2023.</p>
+                    </div>
+                </article>
 
-                <div class="education-year">
-                    PRESENT
+                <article class="education-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="education-date">2021</div>
+                    <div class="education-content">
+                        <span>SECONDARY</span>
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <h4>Alfadanga A.Z Govt. High School</h4>
+                        <p>Completed SSC in 2021.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ACTIVITIES -->
+        <section id="activities" class="section section-width">
+            <div class="section-heading reveal">
+                <p>05 / BEYOND CODE</p>
+                <h2>Life beyond the <em>screen.</em></h2>
+            </div>
+
+            <div class="life-grid">
+                <article class="life-card reveal">
+                    <span class="life-icon">MUN</span>
+                    <small>EVENTS & ACTIVITIES</small>
+                    <h3>Model United Nations</h3>
+                    <p>Participated in MUN activities, gaining experience in communication, research, discussion, teamwork and presenting ideas.</p>
+                </article>
+
+                <article class="life-card reveal">
+                    <span class="life-icon">✦</span>
+                    <small>CREATIVE ACTIVITY</small>
+                    <h3>Poetry Competition</h3>
+                    <p>Participated in poetry competitions and enjoyed expressing ideas through creative writing and performance.</p>
+                </article>
+
+                <article class="life-card reveal">
+                    <span class="life-icon">01</span>
+                    <small>LANGUAGES</small>
+                    <div class="language-list">
+                        <div><span>Bangla</span><b>Native</b></div>
+                        <div><span>English</span><b>Professional</b></div>
+                        <div><span>Hindi</span><b>Basic</b></div>
+                    </div>
+                </article>
+
+                <article class="life-card reveal">
+                    <span class="life-icon">♡</span>
+                    <small>HOBBIES & INTERESTS</small>
+                    <div class="interest-list">
+                        <span>Journaling</span>
+                        <span>Room Decoration</span>
+                        <span>Photography</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section section-width">
+            <div class="contact-panel reveal">
+                <p class="contact-kicker">06 / LET'S CONNECT</p>
+                <h2>Have an idea?<br><em>Let's talk.</em></h2>
+                <p>I'm always open to learning, collaboration, meaningful conversations, and new opportunities.</p>
+
+                <div class="contact-links">
+                    <a href="mailto:sadikajahin988@gmail.com" class="contact-link">
+                        <span>EMAIL</span>
+                        <strong>sadikajahin988@gmail.com</strong>
+                        <b>↗</b>
+                    </a>
+
+                    <a href="https://github.com/jahinsadika369-cloud" target="_blank" rel="noopener" class="contact-link">
+                        <span>GITHUB</span>
+                        <strong>jahinsadika369-cloud</strong>
+                        <b>↗</b>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sadika-jahin-58b9622b3" target="_blank" rel="noopener" class="contact-link">
+                        <span>LINKEDIN</span>
+                        <strong>Sadika Jahin</strong>
+                        <b>↗</b>
+                    </a>
                 </div>
-
-                <div>
-
-                    <h3>
-                        B.Sc. in Software Engineering
-                    </h3>
-
-                    <h4>
-                        Daffodil International University
-                    </h4>
-
-                    <p>
-                        Currently studying Software Engineering with
-                        a focus on programming, algorithms, web development
-                        and software engineering concepts.
-                    </p>
-
-                </div>
-
             </div>
-
         </section>
-
-
-        <!-- ================= CONTACT ================= -->
-
-        <section id="contact" class="section contact-section">
-
-            <div class="section-heading">
-
-                <p>LET'S CONNECT</p>
-
-                <h2>
-                    Get In <span>Touch</span>
-                </h2>
-
-            </div>
-
-
-            <p class="contact-intro">
-
-                Have a project idea or just want to say hello?
-                Feel free to reach out.
-
-            </p>
-
-
-            <div class="contact-grid">
-
-
-                <a href="mailto:sadikajahin988@gmail.com"
-                   class="contact-card">
-
-                    <span class="contact-icon">
-                        ✉
-                    </span>
-
-                    <div>
-
-                        <small>
-                            EMAIL
-                        </small>
-
-                        <strong>
-                            sadikajahin988@gmail.com
-                        </strong>
-
-                    </div>
-
-                </a>
-
-
-                <a href="tel:01992169655"
-                   class="contact-card">
-
-                    <span class="contact-icon">
-                        ☎
-                    </span>
-
-                    <div>
-
-                        <small>
-                            PHONE
-                        </small>
-
-                        <strong>
-                            01992169655
-                        </strong>
-
-                    </div>
-
-                </a>
-
-
-            </div>
-
-        </section>
-
     </main>
 
-
-    <!-- ================= FOOTER ================= -->
-
     <footer>
-
-        <div class="footer-logo">
-            S<span>.</span>J
-        </div>
-
-        <p>
-            Designed & Developed by Sadika Jahin
-        </p>
-
-        <p class="copyright">
-            © 2026 Sadika Jahin. All Rights Reserved.
-        </p>
-
+        <div class="footer-logo">S<span>.</span>J</div>
+        <p>Designed & Developed by Sadika Jahin</p>
+        <p class="copyright">© 2026 Sadika Jahin. All Rights Reserved.</p>
     </footer>
 
-
-    <!-- JavaScript -->
+    <button id="topButton" class="top-button" aria-label="Back to top">↑</button>
     <script src="script.js"></script>
-
 </body>
-
 </html>
